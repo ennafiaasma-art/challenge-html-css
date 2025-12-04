@@ -1,0 +1,15 @@
+
+body{
+    display: flex ;
+    flex-direction: column;
+    justify-self: center;
+}
+button{
+    background-color: aquamarine;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}

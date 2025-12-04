@@ -1,0 +1,18 @@
+
+body{
+    background-color:rgb(209, 201, 190);
+}
+h1{color: whitesmoke;}
+p{
+    background-color: brown;
+
+    color:white;
+    height: 100px;
+    width: 50px;
+    
+}
+button{
+    background-color: rgb(58, 225, 58);
+
+}
+

@@ -1,0 +1,19 @@
+body{
+    background-color: azure;
+    display: flex;
+    height: 100px;
+    width: 100px;
+
+}
+p{
+    background-color: blanchedalmond;
+    display: flex;
+    height: 80px;
+    width: 100px;
+    top: right ;
+}img {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  z-index: -1;
+}
